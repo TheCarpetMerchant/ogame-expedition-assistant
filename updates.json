@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "ogame-expedition-assistant@example.com": {
+      "updates": [
+        {
+          "version": "1.2.2",
+          "update_link": "https://github.com/TheCarpetMerchant/ogame-expedition-assistant/releases/download/v1.2.2/ogame-expedition-assistant-1.2.2.xpi"
+        }
+      ]
+    }
+  }
+}
